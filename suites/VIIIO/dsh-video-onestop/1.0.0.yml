@@ -1,0 +1,17 @@
+id: "dsh-video-onestop"
+owner: "VIIIO"
+version: "1.0.0"
+title:
+  en: "one-stop video production"
+  zh: "一条龙视频制作"
+summary:
+  en: "from topic selection to final delivery, all done in one go."
+  zh: "从选题到出片一条龙搞定视频制作"
+category:
+  primary: "multimedia"
+members:
+  - plugin: "Yang-wudi/dsh-video-gen"
+  - plugin: "STARDUSTLC666/dsh-remotion"
+  - plugin: "STARDUSTLC666/dsh-hyperframes"
+  - plugin: "STARDUSTLC666/dsh-ffmpeg"
+  - plugin: "jhao0413/dsh-video-clip"
